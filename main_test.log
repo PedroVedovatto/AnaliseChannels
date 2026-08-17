@@ -1,0 +1,154 @@
+2026-08-17 11:12:01,952 [INFO] Monitor iniciado.
+2026-08-17 11:12:02,497 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:12:02,665 [INFO] Authentication (password) successful!
+2026-08-17 11:12:03,178 [INFO] Coleta OK: calls=408 channels=786
+2026-08-17 11:12:23,519 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:12:23,664 [INFO] Authentication (password) successful!
+2026-08-17 11:12:24,106 [INFO] Coleta OK: calls=376 channels=734
+2026-08-17 11:12:44,133 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:12:44,281 [INFO] Authentication (password) successful!
+2026-08-17 11:12:44,921 [INFO] Coleta OK: calls=383 channels=728
+2026-08-17 11:13:04,963 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:13:05,103 [INFO] Authentication (password) successful!
+2026-08-17 11:13:06,029 [INFO] Coleta OK: calls=383 channels=741
+2026-08-17 11:13:26,148 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:13:26,294 [INFO] Authentication (password) successful!
+2026-08-17 11:13:26,844 [INFO] Coleta OK: calls=378 channels=726
+2026-08-17 11:14:26,875 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:14:27,012 [INFO] Authentication (password) successful!
+2026-08-17 11:14:27,431 [INFO] Coleta OK: calls=381 channels=718
+2026-08-17 11:15:27,562 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:15:27,728 [INFO] Authentication (password) successful!
+2026-08-17 11:15:28,287 [INFO] Coleta OK: calls=372 channels=717
+2026-08-17 11:16:28,319 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:16:28,456 [INFO] Authentication (password) successful!
+2026-08-17 11:16:28,946 [INFO] Coleta OK: calls=350 channels=668
+2026-08-17 11:17:28,977 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:17:29,112 [INFO] Authentication (password) successful!
+2026-08-17 11:17:29,592 [INFO] Coleta OK: calls=348 channels=668
+2026-08-17 11:18:29,760 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:18:29,896 [INFO] Authentication (password) successful!
+2026-08-17 11:18:30,428 [INFO] Coleta OK: calls=359 channels=682
+2026-08-17 11:23:30,461 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:23:30,600 [INFO] Authentication (password) successful!
+2026-08-17 11:23:31,119 [INFO] Coleta OK: calls=373 channels=704
+2026-08-17 11:28:31,149 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:28:31,308 [INFO] Authentication (password) successful!
+2026-08-17 11:28:31,745 [INFO] Coleta OK: calls=327 channels=628
+2026-08-17 11:33:31,805 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:33:31,963 [INFO] Authentication (password) successful!
+2026-08-17 11:33:32,383 [INFO] Coleta OK: calls=374 channels=716
+2026-08-17 11:38:32,422 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:38:32,568 [INFO] Authentication (password) successful!
+2026-08-17 11:38:32,988 [INFO] Coleta OK: calls=325 channels=626
+2026-08-17 11:43:33,020 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:43:33,197 [INFO] Authentication (password) successful!
+2026-08-17 11:43:33,623 [INFO] Coleta OK: calls=320 channels=615
+2026-08-17 11:48:33,681 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:48:33,856 [INFO] Authentication (password) successful!
+2026-08-17 11:48:34,672 [INFO] Coleta OK: calls=298 channels=562
+2026-08-17 11:53:34,708 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:53:34,850 [INFO] Authentication (password) successful!
+2026-08-17 11:53:35,224 [INFO] Coleta OK: calls=298 channels=568
+2026-08-17 11:58:35,254 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 11:58:35,392 [INFO] Authentication (password) successful!
+2026-08-17 11:58:35,751 [INFO] Coleta OK: calls=261 channels=513
+2026-08-17 12:03:35,794 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:03:35,932 [INFO] Authentication (password) successful!
+2026-08-17 12:03:36,317 [INFO] Coleta OK: calls=246 channels=466
+2026-08-17 12:08:36,357 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:08:36,495 [INFO] Authentication (password) successful!
+2026-08-17 12:08:36,888 [INFO] Coleta OK: calls=242 channels=464
+2026-08-17 12:13:36,928 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:13:37,073 [INFO] Authentication (password) successful!
+2026-08-17 12:13:37,458 [INFO] Coleta OK: calls=233 channels=441
+2026-08-17 12:19:38,576 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:19:38,712 [INFO] Authentication (password) successful!
+2026-08-17 12:19:39,089 [INFO] Coleta OK: calls=212 channels=402
+2026-08-17 12:24:39,117 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:24:39,255 [INFO] Authentication (password) successful!
+2026-08-17 12:24:39,578 [INFO] Coleta OK: calls=195 channels=368
+2026-08-17 12:29:39,615 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:29:39,783 [INFO] Authentication (password) successful!
+2026-08-17 12:29:40,127 [INFO] Coleta OK: calls=179 channels=348
+2026-08-17 12:34:40,161 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:34:40,307 [INFO] Authentication (password) successful!
+2026-08-17 12:34:40,699 [INFO] Coleta OK: calls=172 channels=338
+2026-08-17 12:39:40,737 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:39:40,881 [INFO] Authentication (password) successful!
+2026-08-17 12:39:41,240 [INFO] Coleta OK: calls=192 channels=367
+2026-08-17 12:44:41,270 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:44:41,414 [INFO] Authentication (password) successful!
+2026-08-17 12:44:41,782 [INFO] Coleta OK: calls=182 channels=354
+2026-08-17 12:49:41,822 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:49:41,971 [INFO] Authentication (password) successful!
+2026-08-17 12:49:42,310 [INFO] Coleta OK: calls=212 channels=398
+2026-08-17 12:54:42,342 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:54:42,516 [INFO] Authentication (password) successful!
+2026-08-17 12:54:42,936 [INFO] Coleta OK: calls=201 channels=376
+2026-08-17 12:59:42,971 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 12:59:43,111 [INFO] Authentication (password) successful!
+2026-08-17 12:59:43,493 [INFO] Coleta OK: calls=189 channels=358
+2026-08-17 13:04:43,566 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:04:43,807 [INFO] Authentication (password) successful!
+2026-08-17 13:04:44,203 [INFO] Coleta OK: calls=208 channels=399
+2026-08-17 13:09:44,254 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:09:44,443 [INFO] Authentication (password) successful!
+2026-08-17 13:09:44,795 [INFO] Coleta OK: calls=228 channels=446
+2026-08-17 13:14:44,835 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:14:44,983 [INFO] Authentication (password) successful!
+2026-08-17 13:14:45,391 [INFO] Coleta OK: calls=236 channels=448
+2026-08-17 13:22:09,082 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:22:09,228 [INFO] Authentication (password) successful!
+2026-08-17 13:22:09,601 [INFO] Coleta OK: calls=249 channels=485
+2026-08-17 13:27:09,664 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:27:09,821 [INFO] Authentication (password) successful!
+2026-08-17 13:27:10,292 [INFO] Coleta OK: calls=255 channels=485
+2026-08-17 13:32:10,333 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:32:10,484 [INFO] Authentication (password) successful!
+2026-08-17 13:32:10,892 [INFO] Coleta OK: calls=259 channels=496
+2026-08-17 13:37:10,952 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:37:11,175 [INFO] Authentication (password) successful!
+2026-08-17 13:37:11,607 [INFO] Coleta OK: calls=322 channels=621
+2026-08-17 13:42:11,656 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:42:11,812 [INFO] Authentication (password) successful!
+2026-08-17 13:42:12,267 [INFO] Coleta OK: calls=305 channels=590
+2026-08-17 13:47:12,320 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:47:12,507 [INFO] Authentication (password) successful!
+2026-08-17 13:47:13,002 [INFO] Coleta OK: calls=323 channels=604
+2026-08-17 13:52:13,048 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:52:13,189 [INFO] Authentication (password) successful!
+2026-08-17 13:52:13,669 [INFO] Coleta OK: calls=319 channels=606
+2026-08-17 13:57:13,715 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 13:57:13,868 [INFO] Authentication (password) successful!
+2026-08-17 13:57:14,369 [INFO] Coleta OK: calls=317 channels=616
+2026-08-17 14:02:14,414 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:02:14,552 [INFO] Authentication (password) successful!
+2026-08-17 14:02:15,055 [INFO] Coleta OK: calls=325 channels=633
+2026-08-17 14:07:15,087 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:07:15,222 [INFO] Authentication (password) successful!
+2026-08-17 14:07:15,654 [INFO] Coleta OK: calls=338 channels=666
+2026-08-17 14:12:15,690 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:12:15,833 [INFO] Authentication (password) successful!
+2026-08-17 14:12:16,364 [INFO] Coleta OK: calls=327 channels=633
+2026-08-17 14:17:16,392 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:17:16,527 [INFO] Authentication (password) successful!
+2026-08-17 14:17:17,063 [INFO] Coleta OK: calls=373 channels=713
+2026-08-17 14:22:17,100 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:22:17,242 [INFO] Authentication (password) successful!
+2026-08-17 14:22:17,731 [INFO] Coleta OK: calls=339 channels=658
+2026-08-17 14:27:17,771 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:27:17,993 [INFO] Authentication (password) successful!
+2026-08-17 14:27:18,489 [INFO] Coleta OK: calls=353 channels=678
+2026-08-17 14:32:18,625 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:32:18,831 [INFO] Authentication (password) successful!
+2026-08-17 14:32:19,362 [INFO] Coleta OK: calls=331 channels=644
+2026-08-17 14:37:19,402 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:37:19,630 [INFO] Authentication (password) successful!
+2026-08-17 14:37:20,117 [INFO] Coleta OK: calls=343 channels=668
+2026-08-17 14:42:17,909 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:42:18,057 [INFO] Authentication (password) successful!
+2026-08-17 14:42:18,661 [INFO] Coleta OK: calls=361 channels=698
+2026-08-17 14:47:18,704 [INFO] Connected (version 2.0, client OpenSSH_8.4p1)
+2026-08-17 14:47:18,853 [INFO] Authentication (password) successful!
+2026-08-17 14:47:19,396 [INFO] Coleta OK: calls=341 channels=650
